@@ -570,6 +570,7 @@ pub enum SnippetLanguage {
     Vue,
     Zig,
     Zsh,
+    Prolog
 }
 
 crate::utils::impl_deserialize_from_str!(SnippetLanguage);
@@ -646,6 +647,7 @@ impl FromStr for SnippetLanguage {
             "vue" => Vue,
             "zig" => Zig,
             "zsh" => Zsh,
+            "prolog" => Prolog,
             other => Unknown(other.to_string()),
         };
         Ok(language)

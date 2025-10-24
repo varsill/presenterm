@@ -172,6 +172,7 @@ impl SnippetHighlighter {
             Yaml => "yaml",
             Zsh => "sh",
             Zig => "zig",
+            Prolog => "pl"
         }
     }
 }

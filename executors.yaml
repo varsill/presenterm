@@ -89,6 +89,13 @@ python:
       filename: "snippet.py"
       commands:
         - ["uv", "run", "--script", "-q", "$pwd/snippet.py"]
+prolog:
+  filename: snippet.pl
+  commands:
+    # - ["sh", "-c", "L=$(cat $pwd/snippet.pl) cat $pwd/snippet.pl | swipl -q | tail -n$L | ghead -n -2"]
+    - ["sh", "-c", "cat $pwd/snippet.pl | swipl -q - | grep -v true | sed '/^[[:space:]]*$/d'"]
+    # - ["sh", "-c", "cat $pwd/snippet.pl; swipl -q $pwd/snippet.pl"]
+  hidden_line_prefix: "%% "
 r:
   filename: snippet.R
   commands:

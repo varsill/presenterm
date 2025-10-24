@@ -7,7 +7,7 @@ default:
     background: palette:base
 
 slide_title:
-  alignment: center
+  alignment: left
   padding_bottom: 1
   padding_top: 1
   colors:
@@ -48,10 +48,10 @@ inline_code:
 
 intro_slide:
   title:
-    alignment: center
+    alignment: left
     colors:
       foreground: palette:green
-    font_size: 2
+    font_size: 3
   subtitle:
     alignment: center
     colors:
